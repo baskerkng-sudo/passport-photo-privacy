@@ -128,6 +128,36 @@
         a:hover {
             color: var(--primary);
         }
+        .deletion-box {
+            background-color: #f0fdf4;
+            border: 2px solid #86efac;
+            border-left: 6px solid #16a34a;
+            padding: 24px;
+            border-radius: 12px;
+            margin: 28px 0;
+        }
+        .deletion-box h2 {
+            color: #166534;
+            border-bottom: 2px solid #bbf7d0;
+            padding-bottom: 8px;
+            margin-top: 0;
+            margin-bottom: 14px;
+            font-size: 21px;
+        }
+        .deletion-box h3 {
+            color: #15803d;
+            font-size: 16px;
+            margin-top: 18px;
+            margin-bottom: 8px;
+        }
+        .deletion-box p, .deletion-box li {
+            color: #1f2937;
+            font-size: 15px;
+        }
+        .deletion-box ul {
+            padding-left: 20px;
+            margin-bottom: 12px;
+        }
     </style>
 </head>
 <body>
@@ -136,13 +166,118 @@
         <h1>Privacy Policy</h1>
         <p class="updated">
             <strong>Application:</strong> Passport &amp; ID Photo Maker (Package: <code>com.geethabasker.passportphotomaker</code>)<br>
-            <strong>Effective Date:</strong> November 13, 2026<br>
+            <strong>Effective Date:</strong> November 15, 2026<br>
             <strong>Developer Contact:</strong> <a href="mailto:basker.kng@gmail.com">basker.kng@gmail.com</a>
         </p>
 
         <div class="highlight-box">
             <p><strong>Core Privacy Guarantee:</strong> Passport &amp; ID Photo Maker processes all user photographs, facial alignments, and background segmentations <strong>exclusively on your physical device</strong>. We do not operate photo-processing servers, and we NEVER upload, transmit, view, or sell your personal photographs or biometric images.</p>
         </div>
+
+        <section id="data-deletion" class="deletion-box">
+            <h2>Data Deletion Request – Passport &amp; ID Photo Maker</h2>
+            <p>In compliance with Google Play's User Data policies and global privacy standards, this section provides comprehensive instructions on how users can delete or request the deletion of data associated with <strong>Passport &amp; ID Photo Maker</strong> (Package: <code>com.geethabasker.passportphotomaker</code>).</p>
+
+            <h3>How Users Can Submit a Data Deletion Request</h3>
+            <p>Passport &amp; ID Photo Maker is engineered with a strict <em>privacy-first architecture</em>: the app does not require account creation, user logins, phone numbers, or cloud profile registration. We do not operate remote databases storing your personal photographs or biometric scans. However, to request deletion of any support communications or to exercise data deletion rights:</p>
+            <ul>
+                <li><strong>Email:</strong> <a href="mailto:basker.kng@gmail.com">basker.kng@gmail.com</a></li>
+                <li><strong>Subject Line:</strong> <code>Data Deletion Request – Passport &amp; ID Photo Maker</code></li>
+                <li><strong>Request Details:</strong> Please clearly describe your deletion inquiry (for example, requesting deletion of previous support email correspondence, or submitting a pseudonymous Analytics instance deletion request).</li>
+                <li><strong>Privacy Safeguard:</strong> Please <strong>DO NOT</strong> send personal photographs, biometric images, passwords, payment details, government ID numbers, or any unnecessary sensitive information in your deletion request email.</li>
+                <li><strong>Developer Review &amp; Response:</strong> The developer (Basker) will personally review, verify, and respond to your request within thirty (30) days (or sooner if mandated by regional privacy regulations), confirming the actions taken.</li>
+            </ul>
+
+            <h3>Data Categories &amp; Exact Deletion Procedures</h3>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Data Category</th>
+                            <th>Where Stored / Processed</th>
+                            <th>Who Controls It</th>
+                            <th>Deletion Procedure &amp; Retention Period</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Photos &amp; Exported Documents</strong><br>(JPEG, PNG, PDF print sheets)</td>
+                            <td>Stored exclusively on your physical device storage (e.g. <code>Pictures/PassportPhotoMaker</code>, <code>Documents/PassportPhotoMaker</code>, or custom user-selected folders). Never uploaded to developer servers.</td>
+                            <td><strong>User</strong> (Local device control)</td>
+                            <td>
+                                <strong>Deletion Procedure:</strong> You retain complete, direct control over your photos. You can view, move, or permanently delete any photo or exported sheet at any time using your device's built-in <strong>Gallery</strong>, <strong>Google Photos</strong>, or <strong>Files / File Manager</strong> app.<br>
+                                <strong>Developer Retention:</strong> 0 seconds (the developer never collects, transmits, views, or stores your photographs).
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><strong>Temporary Processing Files</strong><br>(Staged camera captures &amp; preview cache)</td>
+                            <td>Stored in app-private temporary cache storage on your physical device during an active photo preparation session.</td>
+                            <td><strong>User</strong> (Local device control)</td>
+                            <td>
+                                <strong>Deletion Procedure:</strong> Users can clear temporary cache files at any time through:
+                                <br>1. In-app: <strong>Settings &gt; Storage &amp; Cache &gt; Clear Temporary Processing Files</strong>, or
+                                <br>2. Android OS settings: <strong>Settings &gt; Apps &gt; Passport &amp; ID Photo Maker &gt; Storage &amp; cache &gt; Clear Cache / Clear Storage</strong>.
+                                <br>All temporary files are also permanently erased automatically whenever the App is uninstalled.<br>
+                                <strong>Developer Retention:</strong> 0 seconds (stored only on-device).
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><strong>Facial Landmark Information</strong><br>(Alignment guides &amp; face contours)</td>
+                            <td>Transient in-memory RAM coordinates processed locally by on-device ML Kit Face Detection. Not persisted to permanent disk, files, or external servers. Not used for authentication or identification.</td>
+                            <td><strong>User / Ephemeral Device Memory</strong></td>
+                            <td>
+                                <strong>Deletion Procedure:</strong> Facial landmark coordinates are strictly transient objects held in temporary memory during editing and alignment. They are automatically discarded from memory upon conclusion of the editing session or when navigating away from the editor.<br>
+                                <strong>Developer Retention:</strong> 0 seconds (ephemeral; discarded immediately after editing).
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><strong>Direct Support Communications</strong><br>(Support emails &amp; user inquiries)</td>
+                            <td>Developer email inbox (<a href="mailto:basker.kng@gmail.com">basker.kng@gmail.com</a>).</td>
+                            <td><strong>Developer</strong> (Basker)</td>
+                            <td>
+                                <strong>Deletion Procedure:</strong> Send an email to <a href="mailto:basker.kng@gmail.com">basker.kng@gmail.com</a> with the subject <code>Data Deletion Request – Passport &amp; ID Photo Maker</code>. The developer will permanently delete the email conversation and associated contact metadata from the developer inbox and email trash.<br>
+                                <strong>Retention Period:</strong> Kept only as long as necessary to assist the user, or deleted within 30 days of receiving a verified deletion request.
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><strong>Application Analytics Telemetry</strong><br>(Google Firebase Analytics)</td>
+                            <td>Processed by Google Firebase Analytics. Collects pseudonymous app-instance identifiers, screen navigation events, and export format telemetry. <em>Advertising ID collection is disabled in manifest.</em></td>
+                            <td><strong>Google LLC &amp; Developer Console Controls</strong></td>
+                            <td>
+                                <strong>Deletion Procedure:</strong> If you supply your pseudonymous App Instance ID, the developer can submit a deletion request via the Google Analytics User Deletion API. Users can also reset their installation identifier by clearing app storage or reinstalling the App.<br>
+                                <strong>Retention Period:</strong> Configured at the Google Analytics 4 property level (standard GA4 options are 2 months or 14 months for user- and event-level data). <em>Note:</em> The exact property-level retention period must be confirmed in the Firebase / Google Analytics console before publishing. Aggregated operational reports without user identifiers are retained per Google platform policies.
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><strong>Advertising Technical Data &amp; Identifiers</strong><br>(Google Mobile Ads / AdMob)</td>
+                            <td>Processed independently by Google LLC for ad serving, impression measurement, and fraud prevention. May process technical IP address, device metadata, and Google Advertising ID (where consented and available).</td>
+                            <td><strong>Google LLC</strong> (Independent Third Party)</td>
+                            <td>
+                                <strong>Deletion &amp; Control Procedure:</strong> The developer does not operate or possess direct access to Google's internal backend advertising databases and cannot directly delete records from Google's internal infrastructure. Users can independently reset or delete their Google Advertising ID through Android settings (<strong>Settings &gt; Security &amp; privacy &gt; Privacy &gt; Ads &gt; Delete advertising ID</strong>) and manage advertising data via <a href="https://myaccount.google.com/data-and-privacy" target="_blank" rel="noopener noreferrer">Google Account Data &amp; Privacy</a> and <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a>.<br>
+                                <strong>Retention Period:</strong> Retained by Google in accordance with Google Advertising data retention standards (raw IP discarded at lookup; technical logs retained 9 to 18 months).
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><strong>Advertising Consent Records</strong><br>(Google User Messaging Platform)</td>
+                            <td>Stored in device local SharedPreferences (TCF strings &amp; consent status).</td>
+                            <td><strong>User &amp; Google UMP</strong></td>
+                            <td>
+                                <strong>Deletion Procedure:</strong> Users can modify or withdraw consent at any time via <strong>Settings &gt; Advertising Privacy Choices</strong>, or purge stored consent strings by clearing application data in Android settings.<br>
+                                <strong>Retention Period:</strong> Stored locally until modified or cleared by the user.
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3>Clear Distinction of Data Control</h3>
+            <p>To avoid any ambiguity regarding who controls your data:</p>
+            <ul>
+                <li><strong>1. Data the User Controls Locally:</strong> All photographs, exported print documents, in-app cache files, and local consent preferences reside exclusively on your physical Android device. You can delete or clear them at any time using your Gallery, File Manager, or Android Settings without needing developer intervention.</li>
+                <li><strong>2. Data the Developer Can Delete:</strong> The developer does not maintain remote user accounts, passwords, or personal photo databases. The only personal data the developer directly controls is direct email correspondence sent to <code>basker.kng@gmail.com</code>, which will be permanently purged upon verified email request. The developer can also register user deletion requests in Firebase Analytics for specified pseudonymous App Instance IDs.</li>
+                <li><strong>3. Data Independently Controlled by Google:</strong> Technical telemetry and advertising identifiers processed by integrated Google SDKs (Google Mobile Ads and Google UMP) are governed independently by Google LLC under Google's policies. Because the developer cannot access Google's internal databases, requests regarding Google-held records must be exercised through Google's dedicated privacy controls.</li>
+            </ul>
+        </section>
 
         <h2>1. Introduction &amp; Scope</h2>
         <p>This Privacy Policy applies to the <strong>Passport &amp; ID Photo Maker</strong> Android mobile application ("the App"), developed and maintained by Basker ("the developer"). This document explains our data practices, distinguishing clearly between our local, private photo-editing features and the standardized technical data processed by third-party advertising, consent, and analytics software development kits (SDKs).</p>
@@ -243,10 +378,13 @@
         </ul>
 
         <h2>8. Data Retention &amp; User Deletion Rights</h2>
+        <p>For detailed, step-by-step procedures by data category and email submission instructions, please see our dedicated <a href="#data-deletion">Data Deletion Request section</a> at the top of this policy. In summary:</p>
         <ul>
-            <li><strong>User Photos &amp; Documents:</strong> Exported photographs and PDF print sheets remain under your direct control on your device. You can view, share, or delete these files at any time using your device's file manager or gallery app.</li>
+            <li><strong>User Photos &amp; Documents:</strong> Exported photographs and PDF print sheets remain under your direct control on your device. You can view, share, or delete these files at any time using your device's file manager or gallery app. The developer never stores or retains copies.</li>
             <li><strong>Temporary Cache Files:</strong> Staging files created during photo preparation can be purged at any time from within the App by navigating to <em>Settings &gt; Storage &amp; Cache &gt; Clear Temporary Processing Files</em>. You may also clear all temporary app data through Android system settings (<em>Settings &gt; Apps &gt; Passport &amp; ID Photo Maker &gt; Storage &amp; Cache &gt; Clear Cache / Clear Storage</em>).</li>
-            <li><strong>Third-Party Analytics &amp; Advertising Data:</strong> Google Analytics retains user-level and event-level data according to the retention settings configured for the relevant Analytics property and Google's applicable policies. Aggregated reporting may be retained differently.</li>
+            <li><strong>Facial Landmark Alignment Data:</strong> Discarded immediately upon completion of the editing session (0 seconds retention after session ends).</li>
+            <li><strong>Direct Support Communications:</strong> Kept only as long as necessary to resolve support requests, or permanently deleted within 30 days of receiving a verified request to <code>basker.kng@gmail.com</code>.</li>
+            <li><strong>Third-Party Analytics &amp; Advertising Data:</strong> Google Analytics retains user-level and event-level data according to the retention settings configured for the relevant Analytics property (standard GA4 options are 2 months or 14 months) and Google's applicable policies. Aggregated reporting may be retained differently per Google platform rules.</li>
         </ul>
 
         <h2>9. Children's Privacy</h2>
