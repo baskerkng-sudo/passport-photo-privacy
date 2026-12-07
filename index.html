@@ -245,7 +245,17 @@
                             <td><strong>Google LLC &amp; Developer Console Controls</strong></td>
                             <td>
                                 <strong>Deletion Procedure:</strong> If you supply your pseudonymous App Instance ID, the developer can submit a deletion request via the Google Analytics User Deletion API. Users can also reset their installation identifier by clearing app storage or reinstalling the App.<br>
-                                <strong>Retention Period:</strong> Configured at the Google Analytics 4 property level (standard GA4 options are 2 months or 14 months for user- and event-level data). <em>Note:</em> The exact property-level retention period must be confirmed in the Firebase / Google Analytics console before publishing. Aggregated operational reports without user identifiers are retained per Google platform policies.
+                                <strong>Retention Period:</strong><br>
+                                <strong>Google Analytics data retention</strong><br>
+                                The Google Analytics property used by this app is configured with the following data retention settings:
+                                <ul>
+                                    <li>Event-level data: 2 months.</li>
+                                    <li>User-level data: 14 months.</li>
+                                    <li>Reset user data on new activity: Enabled.</li>
+                                </ul>
+                                When a user generates new activity, the 14-month retention period for their associated user-level data is reset. If no new activity occurs before the retention period expires, the associated user-level data is automatically deleted.<br><br>
+                                The reset setting applies only to user-level data; it does not extend the 2-month event-level retention period.<br><br>
+                                These retention settings do not affect most standard aggregated Google Analytics reports.
                             </td>
                         </tr>
                         <tr>
@@ -384,7 +394,7 @@
             <li><strong>Temporary Cache Files:</strong> Staging files created during photo preparation can be purged at any time from within the App by navigating to <em>Settings &gt; Storage &amp; Cache &gt; Clear Temporary Processing Files</em>. You may also clear all temporary app data through Android system settings (<em>Settings &gt; Apps &gt; Passport &amp; ID Photo Maker &gt; Storage &amp; Cache &gt; Clear Cache / Clear Storage</em>).</li>
             <li><strong>Facial Landmark Alignment Data:</strong> Discarded immediately upon completion of the editing session (0 seconds retention after session ends).</li>
             <li><strong>Direct Support Communications:</strong> Kept only as long as necessary to resolve support requests, or permanently deleted within 30 days of receiving a verified request to <code>basker.kng@gmail.com</code>.</li>
-            <li><strong>Third-Party Analytics &amp; Advertising Data:</strong> Google Analytics retains user-level and event-level data according to the retention settings configured for the relevant Analytics property (standard GA4 options are 2 months or 14 months) and Google's applicable policies. Aggregated reporting may be retained differently per Google platform rules.</li>
+            <li><strong>Third-Party Analytics &amp; Advertising Data:</strong> The Google Analytics property used by this app is configured for 2 months of event-level data retention and 14 months of user-level data retention. The user-level retention period resets when new activity occurs. This reset does not extend event-level retention. These settings do not affect most standard aggregated Google Analytics reports.</li>
         </ul>
 
         <h2>9. Children's Privacy</h2>
